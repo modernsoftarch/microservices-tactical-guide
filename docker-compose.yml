@@ -45,7 +45,7 @@ services:
       retries: 20
 
   connect:
-    image: quay.io/debezium/connect:3.7
+    image: quay.io/debezium/connect:3.8
     ports: ["18083:8083"]
     depends_on:
       kafka: { condition: service_healthy }
